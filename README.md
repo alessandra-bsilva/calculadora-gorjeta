@@ -2,7 +2,7 @@
 
 Aplicação web interativa desenvolvida para calcular o valor de gorjetas e o total de uma conta de restaurante com base na qualidade do atendimento, praticando manipulação do DOM, eventos em JavaScript e formatação monetária.
 
-🔗 **Acesse o projeto online:** [Clique aqui para visualizar](https://github.io)
+🔗 **Acesse o projeto online:** [Clique aqui para visualizar](https://alessandra-bsilva.github.io/calculadora-gorjeta/)
 
 ---
 
